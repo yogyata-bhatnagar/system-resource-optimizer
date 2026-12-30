@@ -66,3 +66,11 @@ src/gui/    Qt Widgets interface (MainWindow, Gantt chart, disk-path chart)
 tests/      core_tests.cpp - checks results against textbook examples
 samples/    example input files
 ```
+
+## Limitations (compared to a real OS)
+- Memory allocation here uses fixed partitions; a real OS typically combines paging with dynamic/variable partitioning.
+- CPU burst times are assumed known in advance for SJF/SRTF; real schedulers must estimate them (e.g. with exponential averaging).
+- No multi-core/parallel scheduling is modeled — this is a single-CPU simulation.
+
+## Author
+Yogyata Bhatnagar— B.Tech CSE, Jaypee Institute of Information Technology (JIIT), Noida (Batch 2024–2028)
